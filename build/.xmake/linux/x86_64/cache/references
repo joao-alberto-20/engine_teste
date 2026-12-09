@@ -1,0 +1,8 @@
+{
+    packages = {
+        "/home/nys/.xmake/packages/n/ninja/v1.13.2/0a9451759a4647b5923438b464085dd6",
+        "/home/nys/.xmake/packages/c/cmake/4.3.4/478c5cdb1d4b47ff91b42b2ceeb382a8",
+        "/home/nys/.xmake/packages/p/python/3.14.3/5b29e409d339499392171d61390dfc38",
+        "/home/nys/.xmake/packages/g/glad/v2.0.8/5d66a67545ba4017bd52cbc94eb75fed"
+    }
+}

@@ -1,0 +1,8 @@
+add_requires("libsdl3")
+add_requires("glad")
+add_rules("mode.debug", "mode.release")
+target("janela-foda")
+    set_kind("binary")
+    add_files("../src/main.cpp")
+    set_targetdir("../src")
+    add_packages("libsdl3", "glad")
