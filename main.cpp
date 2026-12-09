@@ -1,8 +1,8 @@
 #include<iostream>
 #include<glad/gl.h>
 #include<SDL3/SDL.h>
-#include"shader/compiler.h"
-#include"mesh/render.h"
+#include"src/shader/compiler.h"
+#include"src/mesh/render.h"
 
 const Uint64 time_fps=60;
 const Uint64 limite_fps=1000000000ULL/time_fps;
@@ -41,7 +41,7 @@ int main(int argc, char* argv[]){
         return 0;
     }
     //compiler shader
-    c_shader s("shader/vertex.shader", "shader/fragment.shader");
+    c_shader s("src/shader/vertex.shader", "src/shader/fragment.shader");
     //configira o triagulo
     render r;
     bool draw=true;
