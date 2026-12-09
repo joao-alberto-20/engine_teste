@@ -1,4 +1,10 @@
 {
+    depfiles_format = "gcc",
+    depfiles = "main.o: ../main.cpp ../src/shader/compiler.h  ../src/shader/../config/config.h ../src/mesh/render.h\
+",
+    files = {
+        "../main.cpp"
+    },
     values = {
         "/usr/bin/g++",
         {
@@ -10,11 +16,5 @@
             "/home/nys/.xmake/packages/g/glad/v2.0.8/5d66a67545ba4017bd52cbc94eb75fed/include",
             "-DNDEBUG"
         }
-    },
-    depfiles_format = "gcc",
-    files = {
-        "../src/main.cpp"
-    },
-    depfiles = "main.o: ../src/main.cpp ../src/shader/compiler.h  ../src/shader/../config/config.h ../src/mesh/render.h\
-"
+    }
 }

@@ -1,4 +1,7 @@
 {
+    files = {
+        "build/.objs/janela-foda/linux/x86_64/release/__/main.cpp.o"
+    },
     values = {
         "/usr/bin/g++",
         {
@@ -9,8 +12,5 @@
             "-lglad",
             "-ldl"
         }
-    },
-    files = {
-        "build/.objs/janela-foda/linux/x86_64/release/__/src/main.cpp.o"
     }
 }
